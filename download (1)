@@ -1,0 +1,21 @@
+# Виртуалды орта
+venv/
+.venv/
+
+# Python кэші
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Мәліметтер базасы (Git-ке жүктелмейді!)
+*.db
+*.sqlite3
+data/
+
+# Құпия баптаулар
+.env
+
+# Редактор файлдары
+.vscode/
+.idea/
+.DS_Store
